@@ -1,0 +1,98 @@
+[
+  {
+    "id": "52",
+    "player": "Brandon Jennings",
+    "orphan_year": "2015/16",
+    "donor_year": "2016/17",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Georgia"
+    ],
+    "donor_missing": [
+      "Georgia"
+    ],
+    "orphan_prev_state": "Arizona",
+    "donor_prev_state": "Minnesota"
+  },
+  {
+    "id": "73",
+    "player": "Charles Bassey",
+    "orphan_year": "2015/16",
+    "donor_year": "2016/17",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Georgia"
+    ],
+    "donor_missing": [
+      "Georgia"
+    ],
+    "orphan_prev_state": "Texas",
+    "donor_prev_state": "New York"
+  },
+  {
+    "id": "98",
+    "player": "Danny Green",
+    "orphan_year": "2022/23",
+    "donor_year": "2018/19",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Utah"
+    ],
+    "donor_missing": [
+      "Utah"
+    ],
+    "orphan_prev_state": "Ohio",
+    "donor_prev_state": "Texas"
+  },
+  {
+    "id": "106",
+    "player": "David Lee",
+    "orphan_year": "2015/16",
+    "donor_year": "2016/17",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Georgia"
+    ],
+    "donor_missing": [
+      "Georgia"
+    ],
+    "orphan_prev_state": "Texas",
+    "donor_prev_state": "California"
+  },
+  {
+    "id": "190",
+    "player": "Ignas Brazdeikis",
+    "orphan_year": "2019/20",
+    "donor_year": "2018/19",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Utah"
+    ],
+    "donor_missing": [
+      "Utah"
+    ],
+    "orphan_prev_state": "New York",
+    "donor_prev_state": "Florida"
+  },
+  {
+    "id": "255",
+    "player": "Jonathon Simmons",
+    "orphan_year": "2015/16",
+    "donor_year": "2016/17",
+    "orphan_rows": 1,
+    "donor_rows": 27,
+    "orphan_states": [
+      "Georgia"
+    ],
+    "donor_missing": [
+      "Georgia"
+    ],
+    "orphan_prev_state": "Indiana",
+    "donor_prev_state": "Minnesota"
+  }
+]
